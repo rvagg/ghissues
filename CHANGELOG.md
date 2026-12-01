@@ -1,3 +1,9 @@
+## [2.0.15](https://github.com/rvagg/ghissues/compare/v2.0.14...v2.0.15) (2026-12-01)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#29](https://github.com/rvagg/ghissues/issues/29)) ([58d88b0](https://github.com/rvagg/ghissues/commit/58d88b08618cbd2c47c3a05e35d02ddff03554b2))
+
 ## [2.0.14](https://github.com/rvagg/ghissues/compare/v2.0.13...v2.0.14) (2026-10-30)
 
 ### Trivial Changes

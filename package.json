@@ -1,6 +1,6 @@
 {
   "name": "ghissues",
-  "version": "2.0.14",
+  "version": "2.0.15",
   "description": "Interact with the GitHub issues API",
   "type": "module",
   "exports": "./ghissues.js",
