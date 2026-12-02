@@ -1,3 +1,9 @@
+## [2.0.16](https://github.com/rvagg/ghissues/compare/v2.0.15...v2.0.16) (2026-12-02)
+
+### Trivial Changes
+
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#30](https://github.com/rvagg/ghissues/issues/30)) ([7ab615d](https://github.com/rvagg/ghissues/commit/7ab615d7744d17a4302e82ac4a31a50645b64869))
+
 ## [2.0.15](https://github.com/rvagg/ghissues/compare/v2.0.14...v2.0.15) (2026-12-01)
 
 ### Trivial Changes
